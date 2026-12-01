@@ -13,6 +13,7 @@
 2012,'2012','Charles Rd / Dixon Ct',44.65560,-63.74771,0,1537247
 2013,'2013','Charles Rd @ Charles Rd Pk',44.65605,-63.74611,0,1537248
 2014,'2014','Knightsridge Dr / Dunbrack St',44.67065,-63.66164,0,1537249
+2015,'2015','Windsor St / Young St',44.65716,-63.60774,0,1537250
 2016,'2016','Windsor St / Bayers Rd',44.65723,-63.60793,0,1537251
 2017,'2017','Wright Ave / MacDonald Ave',44.70206,-63.60037,0,1537252
 2019,'2019','Hammonds Plains Rd / Lewis Dr',44.72665,-63.71238,0,1537254
@@ -150,7 +151,7 @@
 2172,'2172','Alabaster Way / Quartz Dr',44.60926,-63.60273,0,1538394
 2173,'2173','Alabaster Way / Drysdale Rd',44.61114,-63.60530,0,1538395
 2174,'2174','Theakston Ave / Danforth Rd',44.61217,-63.60871,0,1538396
-2175,'2175','Pine Grv Dr / Theakston Way',44.61041,-63.61240,0,1538397
+2175,'2175','Pine Grv Dr / Theakston Ave',44.61041,-63.61240,0,1538397
 2176,'2176','Pine Grove Dr @ Civic 24',44.61199,-63.61499,0,1538398
 2177,'2177','Williams Lk Rd / Herring Cv Rd',44.61590,-63.61312,0,1538399
 2178,'2178','Williams Lk Rd / Lyons Ave',44.61712,-63.61157,0,1538400
@@ -240,6 +241,7 @@
 2267,'2267','Collins Grv / Spring Ave',44.67398,-63.51561,0,1539329
 2268,'2268','Collins Grv @ Civic 83',44.67189,-63.51441,0,1539330
 2269,'2269','Collins Grv / Collins Grv Rg',44.67103,-63.51162,0,1539331
+2270,'2270','Portland Hls Dr / Summer Field Way',44.66626,-63.50808,0,1539353
 2271,'2271','Hwy 7 / Hummingbird Dr',44.72386,-63.39698,0,1539354
 2273,'2273','Barrington St / Hanover St',44.66583,-63.59594,0,1539356
 2274,'2274','Barrington St / Young St',44.66580,-63.59568,0,1539357
@@ -265,7 +267,7 @@
 2295,'2295','Cutler Ave / Jim Connors Ave',44.71840,-63.55948,0,1539420
 2296,'2296','Cutler Ave / Civic 680',44.71356,-63.55962,0,1539421
 2297,'2297','Hudson Way @ Civic 10',44.68359,-63.61014,0,1539422
-2298,'2298','Hudson Way / Princess Margaret Blvd',44.68673,-63.60981,0,1539423
+2298,'2298','Hudson Way / Princess Margaret Blvd',44.68701,-63.60977,0,1539423
 2299,'2299','Willett St / Frederick Ave',44.65114,-63.64420,0,1539424
 2300,'2300','Kelly St / Halef Ct',44.63383,-63.62915,0,1540097
 2302,'2302','Flamingo Dr / Dipper Cr',44.67050,-63.65790,0,1540099
@@ -311,8 +313,8 @@
 2353,'2353','Prospect Rd / Carpool Pkng Lot',44.63165,-63.66302,0,1540255
 2354,'2354','Young St / Isleville St',44.66142,-63.59986,0,1540256
 2355,'2355','Pinecrest Dr / Primrose St',44.68526,-63.58316,0,1540257
-2356,'2356','Primrose St / Roberts Bruns Dr',44.68230,-63.58569,0,1540258
-2357,'2357','Commodore Dr / John Savage',44.70287,-63.57402,0,1540259
+2356,'2356','Primrose St / Robert Burns Dr',44.68230,-63.58569,0,1540258
+2357,'2357','Commodore Dr / John Savage Ave',44.70287,-63.57402,0,1540259
 2358,'2358','Southgate Dr / McQuillan Ln',44.70947,-63.67514,0,1540260
 2359,'2359','Alderney Dr / Patuo''kn',44.66624,-63.56441,0,1540261
 2360,'2360','Akerley Blvd / Burnside Dr',44.71510,-63.58906,0,1540283
@@ -321,10 +323,12 @@
 2363,'2363','Dutch Vlg Rd / Central Ave',44.65493,-63.63218,0,1540286
 2364,'2364','Quinpool Rd / Windsor St',44.64683,-63.59239,0,1540287
 2365,'2365','Spring Ave / Dorothea Dr',44.67613,-63.51699,0,1540288
-2366,'2366','Commodore Dr / John Savage',44.70229,-63.57530,0,1540289
+2366,'2366','Commodore Dr / John Savage Ave',44.70229,-63.57530,0,1540289
 2367,'2367','Larry Uteck Blvd / Brookline Dr',44.70867,-63.70936,0,1540290
 2368,'2368','Larry Uteck Blvd / Broad St',44.70882,-63.70918,0,1540291
 2369,'2369','Pinecrest Dr / Primrose St',44.68473,-63.58240,0,1540292
+2370,'2370','Larry Uteck / Abbington Ave',44.70758,-63.70840,0,1540314
+2371,'2371','Larry Uteck / Brookline Dr',44.70773,-63.70884,0,1540315
 2372,'2372','Barrington St / Devonshire Ave',44.66311,-63.59239,0,1540316
 2389,'2389','Connaught Ave / Bayers Rd',44.65175,-63.61399,0,1540354
 2391,'2391','Almon St / Oxford St',44.65136,-63.60686,0,1540377
@@ -332,6 +336,10 @@
 2393,'2393','Almon St / Connolly St',44.65000,-63.60856,0,1540379
 2394,'2394','Almon St / Oxford St',44.65148,-63.60647,0,1540380
 2399,'2399','Astral Dr / Sherwood St',44.65014,-63.47409,0,1540385
+2400,'2400','Portland Ests Blvd W / Eisener Blvd',44.66512,-63.51623,0,1541058
+2401,'2401','Herring Cv Rd / Gln Baker Dr',44.57736,-63.57668,0,1541059
+2403,'2403','Ridgevalley Rd / Bromley Rd',44.63025,-63.62190,0,1541061
+2406,'2406','Coburg Rd / Larch St',44.63807,-63.59532,0,1541064
 6001,'6001','Akerley Blvd @ Civic 75',44.71311,-63.59529,0,1656379
 6002,'6002','Akerley Blvd / Joseph Zatzman Dr',44.71119,-63.60138,0,1656380
 6003,'6003','Akerley Blvd / Joseph Zatzman Dr',44.71212,-63.59813,0,1656381
@@ -574,7 +582,7 @@
 6288,'6288','Bedford Hwy / Watervista Ln',44.67905,-63.65076,0,1658556
 6289,'6289','Bedford Hwy / Bayview Rd',44.66542,-63.63554,0,1658557
 6290,'6290','Bedford Hwy / Southgate Dr',44.71075,-63.67079,0,1658579
-6291,'6291','Bell Rd / Robie St',44.64700,-63.58869,0,1658580
+6291,'6291','Bell Rd / Robie St',44.64699,-63.58806,0,1658580
 6292,'6292','Belle Vista Dr / Woodlawn Rd',44.67739,-63.52715,0,1658581
 6293,'6293','Belle Vista Dr @ Civic 35',44.68031,-63.51509,0,1658582
 6294,'6294','Belle Vista Dr / Spring Ave',44.67872,-63.51784,0,1658583
@@ -703,7 +711,6 @@
 6448,'6448','Coburg Rd / Henry St',44.63962,-63.58864,0,1660354
 6449,'6449','Coburg Rd / Lemarchant St',44.63897,-63.59154,0,1660355
 6450,'6450','Coburg Rd / Lemarchant St',44.63912,-63.59083,0,1660377
-6451,'6451','Coburg Rd / Lilac St',44.63823,-63.59447,0,1660378
 6452,'6452','Coburg Rd / Robie St',44.64009,-63.58736,0,1660379
 6453,'6453','Coburg Rd / Oxford St',44.63801,-63.59591,0,1660380
 6454,'6454','Coburg Rd / Henry St',44.63951,-63.58916,0,1660381
@@ -845,6 +852,9 @@
 6622,'6622','Bluewater Rd / Hammonds Plains Rd',44.72654,-63.70744,0,1662208
 6623,'6623','Eileen Stubbs Ave / MacLean Ave',44.69812,-63.57819,0,1662209
 6624,'6624','Eisener St / Wedgewood Ave',44.65334,-63.73790,0,1662210
+6625,'6625','Eisener Blvd / Woodlawn Public Library',44.66813,-63.52239,0,1662211
+6626,'6626','Eisener Blvd / Norm Newman Dr',44.66925,-63.52488,0,1662212
+6627,'6627','Eisener Blvd / Norm Newman Dr',44.67002,-63.52469,0,1662213
 6628,'6628','Eisener St / Wedgewood Ave',44.65359,-63.73814,0,1662214
 6629,'6629','Ellenvale Ave / Anderson St',44.67750,-63.52017,0,1662215
 6630,'6630','Ellenvale Ave / Anderson St',44.67746,-63.51989,0,1662237
@@ -854,6 +864,7 @@
 6634,'6634','Ellenvale Ave / Waltdale Dr',44.67628,-63.52569,0,1662241
 6635,'6635','Ellenvale Ave / Alberta St',44.67657,-63.52296,0,1662242
 6636,'6636','Ellenvale Ave / Spring Ave',44.67771,-63.51847,0,1662243
+6639,'6639','Eisener Blvd / Woodlawn Public Library',44.66807,-63.52164,0,1662246
 6641,'6641','Eileen Stubbs Ave / MacLean Ave',44.69675,-63.57647,0,1662269
 6642,'6642','1st Lk Dr @ Sackville Lks Pk',44.76893,-63.65153,0,1662270
 6643,'6643','Bedford Windsor Ramp / Windsor St',44.66236,-63.62256,0,1662271
@@ -870,7 +881,7 @@
 6655,'6655','Farnham Gt Rd / Scotch Pine Terr',44.67233,-63.67039,0,1662304
 6656,'6656','Farnham Gt Rd / Parkland Dr',44.67140,-63.67487,0,1662305
 6657,'6657','Radcliffe Dr / Dunbrack St',44.66578,-63.66069,0,1662306
-6658,'6658','Radcliffe Dr / Raleigh Ct',44.66477,-63.66488,0,1662307
+6658,'6658','Radcliffe Dr / Raleigh Ct',44.66521,-63.66453,0,1662307
 6659,'6659','Radcliffe Dr / Stratford Way',44.66236,-63.66501,0,1662308
 6660,'6660','Lacewood Dr / Willett St',44.66240,-63.65684,0,1662330
 6664,'6664','Forest Hls Pky / Cole Harbour Rd',44.67332,-63.49059,0,1662334
@@ -1074,7 +1085,6 @@
 6893,'6893','Herring Cove Rd / Civic 565',44.59892,-63.60525,0,1664348
 6894,'6894','Herring Cv Rd / Barclay Ave',44.58683,-63.59081,0,1664349
 6895,'6895','Herring Cv Rd / Arbutus Ave',44.58189,-63.58371,0,1664350
-6896,'6896','Herring Cv Rd / Gln Baker Dr',44.57699,-63.57624,0,1664351
 6897,'6897','Herring Cv Rd / Greystone Dr',44.60340,-63.61148,0,1664352
 6898,'6898','Herring Cv Rd / Lynnett Rd',44.60202,-63.60938,0,1664353
 6899,'6899','Herring Cv Rd / McIntosh St',44.60087,-63.60769,0,1664354
@@ -1086,7 +1096,7 @@
 6905,'6905','Herring Cv Rd / Williams Lk Rd',44.61565,-63.61504,0,1665032
 6906,'6906','Herring Cv Rd @ Winchester Ave',44.63265,-63.61842,0,1665033
 6907,'6907','Herring Cove Rd / Levis St',44.61012,-63.61712,0,1665034
-6908,'6908','Herring Cv Rd / Bronson Ave',44.59119,-63.59567,0,1665035
+6908,'6908','Herring Cv Rd / Bronson Ave',44.59106,-63.59549,0,1665035
 6909,'6909','Herring Cv Rd / Shoreham Ln',44.62954,-63.61751,0,1665036
 6910,'6910','Herring Cv Rd / Maplewood Dr',44.63489,-63.62107,0,1665058
 6911,'6911','Herring Cv Rd / Woodcrest Ave',44.59263,-63.59718,0,1665059
@@ -1252,8 +1262,8 @@
 7116,'7116','North Preston Rd / Smith Ln',44.74126,-63.46473,0,1687167
 7117,'7117','N Preston Rd / Johnson Rd',44.73816,-63.46395,0,1687168
 7118,'7118','North Preston Rd / Ernie Ln',44.73831,-63.46414,0,1687169
-7119,'7119','Lakelands Blvd / St Margarets Bay Rd',44.63645,-63.66909,0,1687170
-7120,'7120','Lakelands Blvd / St Margarets Bay Rd',44.63630,-63.66938,0,1687192
+7119,'7119','Lakelands Blvd / St Margarets Bay Rd',44.63662,-63.66906,0,1687170
+7120,'7120','Lakelands Blvd / St Margarets Bay Rd',44.63705,-63.66927,0,1687192
 7121,'7121','Lancaster Dr / Dragonfly Ln',44.56596,-63.56192,0,1687193
 7122,'7122','Lancaster Dr / Ketch Harbour Rd',44.56510,-63.56364,0,1687194
 7124,'7124','Larry Uteck Blvd @ Civic 54',44.69859,-63.66422,0,1687196
@@ -1592,6 +1602,7 @@
 8027,'8027','Poplar Dr / Evergreen Dr',44.67451,-63.49727,0,1716029
 8028,'8028','Portland St / Joffre St',44.66854,-63.54381,0,1716030
 8030,'8030','Fall River Park & Ride',44.80272,-63.59747,0,1716053
+8031,'8031','Portland Ests Blvd W @ Civic 51',44.66497,-63.51624,0,1716054
 8035,'8035','Portland St / Canal St',44.66773,-63.56301,0,1716058
 8036,'8036','Portland St / Chestnut Ln',44.66939,-63.54268,0,1716059
 8037,'8037','Portland St / Eisener Blvd',44.67186,-63.52482,0,1716060
@@ -1635,7 +1646,7 @@
 8081,'8081','Purcells Cv Rd / Colindale St',44.63033,-63.60892,0,1716209
 8082,'8082','Purcells Cv Rd / Civic 2310',44.62206,-63.58446,0,1716210
 8083,'8083','Purcells Cv Rd @ Braeburn Rd',44.63618,-63.61993,0,1716211
-8084,'8084','Purcells Cv Rd @ Ferguson Cv Rd',44.60673,-63.56354,0,1716212
+8084,'8084','Purcells Cv Rd / Fergusons Cv Rd',44.60673,-63.56354,0,1716212
 8086,'8086','Purcells Cv Rd / Anchor Dr',44.63724,-63.61970,0,1716214
 8087,'8087','Purcells Cove Rd / Halls Rd',44.62272,-63.58933,0,1716215
 8088,'8088','Purcells Cove Rd / Halls Rd',44.62302,-63.58994,0,1716216
@@ -1674,7 +1685,7 @@
 8121,'8121','Purcells Cv Rd / Wenlock Grv',44.62380,-63.59478,0,1716984
 8122,'8122','Purcells Cv Rd / Sailboat Ln',44.63385,-63.61522,0,1716985
 8123,'8123','Purcells Cv Rd / Devils Hl Rd',44.60154,-63.56158,0,1716986
-8124,'8124','Purcells Cv Rd / Ferguson Cv Rd',44.60681,-63.56360,0,1716987
+8124,'8124','Purcells Cv Rd / Fergusons Cv Rd',44.60681,-63.56360,0,1716987
 8125,'8125','Purcells Cv Rd / Civic 2372',44.62073,-63.58262,0,1716988
 8126,'8126','Quarry Rd / St Margarets Bay Rd',44.63644,-63.63136,0,1716989
 8127,'8127','Windmill Rd / Lyle St',44.66759,-63.58103,0,1716990
@@ -1699,8 +1710,7 @@
 8162,'8162','Raymoor Dr / Main St',44.68433,-63.53160,0,1717109
 8165,'8165','North Ridge Rd Turning Loop',44.67193,-63.61619,0,1717112
 8166,'8166','Ridgevalley Rd / Cavendish Rd',44.62884,-63.61989,0,1717113
-8167,'8167','Ridgevalley Rd / Limerick Rd',44.63004,-63.62134,0,1717114
-8168,'8168','Ridgevalley Rd / Bromley Rd',44.62988,-63.62113,0,1717115
+8167,'8167','Ridgevalley Rd / Limerick Rd',44.63026,-63.62191,0,1717114
 8169,'8169','Ridgevalley Rd / Highfield St',44.62798,-63.61903,0,1717116
 8170,'8170','Riverview Cr @ Civic 46',44.74165,-63.65104,0,1717138
 8171,'8171','Micmac Terminal Bay 1',44.68539,-63.56082,0,1717139
@@ -1766,6 +1776,8 @@
 8248,'8248','Rosedale Ave / Alex St',44.65306,-63.63751,0,1718014
 8249,'8249','Rosedale Ave / Alex St',44.65315,-63.63759,0,1718015
 8250,'8250','Rosedale Ave @ Hillcrest St',44.65175,-63.64049,0,1718037
+8253,'8253','Russell Lk Dr / Hillview Dr',44.66378,-63.52068,0,1718040
+8258,'8258','Russell Lake Dr @ Civic 50',44.66358,-63.52049,0,1718045
 8259,'8259','Sackville Dr / Civic 745',44.77214,-63.69165,0,1718046
 8262,'8262','Scot St / Desmond Ave',44.65643,-63.62811,0,1718070
 8263,'8263','Sea King Dr / Lancaster Dr',44.68719,-63.57221,0,1718071
@@ -2000,7 +2012,7 @@
 8562,'8562','Windsor St / Hood St',44.66080,-63.61579,0,1720953
 8563,'8563','Windsor St / Lady Hammond Rd',44.66188,-63.62177,0,1720954
 8564,'8564','Windsor St / London St',44.65510,-63.60469,0,1720955
-8565,'8565','Windsor St / Maxwell St',44.66011,-63.61284,0,1720956
+8565,'8565','Windsor St / Maxwell Ave',44.66011,-63.61284,0,1720956
 8566,'8566','Windsor St @ North St',44.65232,-63.59859,0,1720957
 8567,'8567','Windsor St / Strawberry Hl St',44.66085,-63.61579,0,1720958
 8569,'8569','Windsor St / Summit St',44.65325,-63.60059,0,1720960
@@ -2173,6 +2185,7 @@
 8825,'8825','Hollis St / Morris St',44.64257,-63.57031,0,1723715
 8826,'8826','Hollis St / Terminal Rd',44.64082,-63.56944,0,1723716
 8827,'8827','Brooks Dr @ Lake Eagle Dr',44.72471,-63.43039,0,1723717
+8839,'8839','Portland Hls Dr @ Civic 537',44.66664,-63.50805,0,1723750
 8841,'8841','Baker Dr / Norm Newman Dr',44.66746,-63.53110,0,1723773
 8842,'8842','Baker Dr / Coldstream Run',44.66545,-63.52992,0,1723774
 8843,'8843','Baker Dr / Freshwater Tr',44.66316,-63.52992,0,1723775
